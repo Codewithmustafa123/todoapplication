@@ -1,0 +1,62 @@
+@media (max-width: 768px) {
+    body {
+        padding: 25px 15px;
+    }
+
+    form {
+        flex-wrap: wrap;
+    }
+
+    form div {
+        flex: 1 1 45%;
+    }
+
+    li {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    form div {
+        width: 100%;
+    }
+
+    form button {
+        width: 100%;
+    }
+
+    li {
+        gap: 10px;
+        padding: 13px;
+    }
+
+    li span:first-of-type {
+        flex: 1 1 75%;
+    }
+
+    li span:nth-of-type(3) {
+        width: 100%;
+    }
+
+    section div:has(> button) button {
+        flex: 1;
+        padding: 9px 5px;
+    }
+}
